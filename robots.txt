@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://r2d2links.livehealthylovelife.com/sitemap.xml
