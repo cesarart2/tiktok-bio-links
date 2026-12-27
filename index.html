@@ -137,6 +137,15 @@
     color: var(--accent-deep);
   }
   .links .section:first-child { margin-top: 0; }
+  .promo { background: var(--card); border: 1px solid var(--accent); border-radius: 16px; box-shadow: var(--shadow); padding: 18px 16px; margin-bottom: 26px; }
+  .promo h2 { font-size: 19px; line-height: 1.3; margin-bottom: 4px; }
+  .promo p { font-size: 13px; color: var(--muted); }
+  .promo .code { display: flex; align-items: center; gap: 10px; border: 1.5px dashed var(--accent-deep); border-radius: 12px; padding: 8px 8px 8px 14px; margin: 14px 0 6px; }
+  .promo .code strong { flex: 1; min-width: 0; font-size: 18px; letter-spacing: 0.5px; user-select: all; -webkit-user-select: all; }
+  .promo button { font: inherit; font-weight: 600; font-size: 14px; min-height: 44px; min-width: 88px; border: 0; border-radius: 9px; background: rgba(185, 164, 214, 0.25); color: #5f429a; cursor: pointer; }
+  .promo ol { margin: 14px 0 16px 20px; font-size: 14px; display: grid; gap: 6px; }
+  .promo .btn { display: block; text-align: center; text-decoration: none; background: var(--accent-deep); color: #fff; font-weight: 700; font-size: 15px; border-radius: 12px; padding: 13px; margin-bottom: 12px; }
+  .promo button:focus-visible, .promo .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
   footer {
     margin-top: 32px;
     text-align: center;
@@ -152,6 +161,23 @@
     <h1 class="name">R2D2</h1>
     <p class="bio">¡Hola! Qué gusto que estés aquí 💛 Aquí guardo los aromas, aceites y cositas de bienestar que uso en casa.</p>
   </section>
+
+  <!-- PROMO yl-employee-50-off-pilot-2027 · ends 2027-01-29 · remove this section, its .promo CSS and the script at the bottom after that date -->
+  <section class="promo">
+    <h2>🌿 50% de descuento en tu primera compra de Young Living</h2>
+    <p>Sobre el precio al público, para clientes nuevos, hasta el 29 de enero.</p>
+    <div class="code"><strong id="code" translate="no">CDELAPIEDRA27</strong><button type="button" id="copy" aria-live="polite">Copiar</button></div>
+    <p>Escríbelo todo en MAYÚSCULAS.</p>
+    <ol>
+      <li>Copia el código.</li>
+      <li>Abre la tienda y agrega lo que te guste con <b translate="no">Add to Cart</b>.</li>
+      <li>En el carrito, toca <b translate="no">Promo Code?</b>, pega el código y toca <b translate="no">Apply</b>.</li>
+      <li>Revisa que el precio baje antes de pagar.</li>
+    </ol>
+    <a class="btn" href="https://www.youngliving.com/us/en/category/employee-favorites?EXID=qaa2_AAA&amp;enrollerId=5665736&amp;sponsorId=5665736" rel="noopener sponsored">Ver la tienda de Young Living →</a>
+    <p>Es la tienda de Estados Unidos y está en inglés. Un empleado de Young Living comparte este código y maneja esta página.</p>
+  </section>
+  <!-- /PROMO -->
 
   <nav class="links">
     <h2 class="section">🌿 Mi perfume natural</h2>
@@ -268,5 +294,12 @@
     Sígueme en TikTok
   </footer>
 </main>
+<script>
+  document.getElementById('copy').addEventListener('click', async function () {
+    var c = document.getElementById('code');
+    try { await navigator.clipboard.writeText(c.textContent); this.textContent = 'Copiado'; }
+    catch (e) { getSelection().selectAllChildren(c); this.textContent = 'Seleccionado'; }
+  });
+</script>
 </body>
 </html>
