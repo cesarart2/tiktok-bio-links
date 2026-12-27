@@ -39,7 +39,11 @@
   details:first-of-type { margin-top:8px; }
   summary { cursor:pointer; font-weight:600; font-size:15px; padding:13px 0; }
   details p { color:var(--muted); font-size:14px; padding-bottom:14px; }
-  a:focus-visible, button:focus-visible, summary:focus-visible { outline:3px solid #a9bb9f; outline-offset:2px; }
+  a:focus-visible, .grid a:focus-visible, button:focus-visible, summary:focus-visible { outline:3px solid #a9bb9f; outline-offset:2px; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px 10px; margin-top:16px; }
+  .grid a { text-decoration:none; color:var(--ink); font-size:13px; font-weight:600; line-height:1.3; border-radius:12px; }
+  .grid img { display:block; width:100%; height:auto; aspect-ratio:1; object-fit:cover; border-radius:12px; margin-bottom:7px; }
+  .grid small { display:block; font-size:12px; font-weight:400; color:var(--muted); }
   footer { text-align:center; color:var(--muted); font-size:12px; margin-top:22px; }
 </style>
 </head>
@@ -60,12 +64,24 @@
     <p class="caps">Use ALL CAPITAL letters. It may not work in lowercase.</p>
     <ol>
       <li><span>Copy the code above.</span></li>
-      <li><span>Open the shop and add what you like to your cart.</span></li>
+      <li><span>Tap a photo below, or open the shop, and add what you like to your cart.</span></li>
       <li><span>In the cart, tap <b>Promo Code?</b></span></li>
       <li><span>Paste the code and tap <b>Apply</b>. Check that the price drops before you pay.</span></li>
     </ol>
     <a class="btn" href="https://www.youngliving.com/us/en/category/employee-favorites?EXID=qaa2_AAA&amp;enrollerId=5665736&amp;sponsorId=5665736" rel="noopener sponsored">Shop employee favorites</a>
     <p class="disclosure">This code is shared by a Young Living employee, who runs this page.</p>
+  </section>
+
+  <!-- VIDEO PRODUCTS · newest first, add one when its video airs · the .lead line mentions the code: change it when the promo ends -->
+  <section class="card">
+    <h2>Shop what you saw in my videos</h2>
+    <p class="lead">Copy the code first, then tap a photo. If a 10% pop-up opens, close it: <b>your code gives you 50%.</b></p>
+    <div class="grid">
+      <a href="https://www.youngliving.com/us/en/product/stress-away-roll-on?EXID=qaa2_AAA&amp;enrollerId=5665736&amp;sponsorId=5665736" rel="noopener sponsored"><img src="photos/roll-on.jpg" alt="" width="400" height="400" />Stress Away Roll-On<small>Bedtime routine video</small></a>
+      <a href="https://www.youngliving.com/us/en/product/rosemary-essential-oil?EXID=qaa2_AAA&amp;enrollerId=5665736&amp;sponsorId=5665736" rel="noopener sponsored"><img src="photos/rosemary.jpg" alt="" width="400" height="400" />Rosemary Oil<small>Hair oil video</small></a>
+      <a href="https://www.youngliving.com/us/en/product/adobe-mist-ultrasonic-ceramic-diffuser?EXID=qaa2_AAA&amp;enrollerId=5665736&amp;sponsorId=5665736" rel="noopener sponsored"><img src="photos/diffuser.jpg" alt="" width="400" height="400" />Adobe Mist Diffuser<small>3 diffuser mistakes video</small></a>
+    </div>
+    <p class="disclosure">These are Young Living products. This page is run by a Young Living employee.</p>
   </section>
 
   <section class="card">
