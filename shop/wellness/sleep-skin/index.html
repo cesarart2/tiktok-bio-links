@@ -63,6 +63,8 @@
     background: linear-gradient(135deg, var(--accent) 0%, var(--accent-deep) 100%);
     display: flex; align-items: center; justify-content: center; font-size: 26px;
   }
+  .photo { width: 84px; height: 84px; border-radius: 14px; object-fit: cover; flex-shrink: 0; display: block; background: rgba(138,168,115,0.10); }
+  .icon { width: 84px !important; height: 84px !important; font-size: 36px !important; }
   .info { flex: 1; min-width: 0; }
   .name { font-weight: 700; font-size: 16px; }
   .desc { font-size: 13.5px; color: var(--muted); margin-top: 2px; }
@@ -91,7 +93,7 @@
   <nav class="links">
     <div class="card">
       <div class="row">
-        <span class="icon">🌙</span>
+        <img class="photo" src="/shop/wellness/photos/magnesium.jpg" alt="" width="84" height="84">
         <span class="info">
           <div class="name">Magnesium Glycinate</div>
           <div class="desc">My nightly gut reset — eases bloating and helps me sleep.</div>
@@ -102,7 +104,7 @@
 
     <div class="card">
       <div class="row">
-        <span class="icon">🛏️</span>
+        <img class="photo" src="/shop/wellness/photos/pillowcase.jpg" alt="" width="84" height="84">
         <span class="info">
           <div class="name">Silk Pillowcase</div>
           <div class="desc">Gentler on skin and hair while you sleep.</div>
@@ -135,7 +137,7 @@
 
     <div class="card">
       <div class="row">
-        <span class="icon">🌼</span>
+        <img class="photo" src="/shop/wellness/photos/chamomile.jpg" alt="" width="84" height="84">
         <span class="info">
           <div class="name">Organic chamomile tea</div>
           <div class="desc">The same mug, every night — the hour before bed starts here</div>
