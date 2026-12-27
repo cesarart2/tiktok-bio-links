@@ -85,7 +85,7 @@
     background: var(--card);
     border: 1px solid var(--border);
     border-radius: 16px;
-    padding: 16px 18px;
+    padding: 10px 14px 10px 10px;
     text-decoration: none;
     color: var(--text);
     box-shadow: var(--shadow);
@@ -110,6 +110,9 @@
     font-size: 22px;
     flex-shrink: 0;
   }
+  .foto, .icon { width: 88px; height: 88px; border-radius: 12px; flex-shrink: 0; }
+  .foto { object-fit: cover; display: block; background: rgba(185, 164, 214, 0.16); }
+  .icon { font-size: 40px; }
   .text { flex: 1; min-width: 0; }
   .label {
     font-weight: 600;
@@ -151,34 +154,9 @@
   </section>
 
   <nav class="links">
-    <h2 class="section">🎁 Guías gratis para ti</h2>
-    <a class="link" href="/go/canela/?src=bio-tiktok" rel="noopener">
-      <span class="icon">📥</span>
-      <span class="text">
-        <div class="label">GRATIS: Canela de Ceilán vs. común (PDF)</div>
-        <div class="desc">Cómo reconocerla en la tienda en 10 segundos · sin correo, se abre al momento</div>
-      </span>
-      <span class="arrow" aria-hidden="true">→</span>
-    </a>
-    <a class="link" href="/go/guia/?src=bio-tiktok" rel="noopener">
-      <span class="icon">📥</span>
-      <span class="text">
-        <div class="label">GRATIS: Perfume Sin Tóxicos (PDF)</div>
-        <div class="desc">10 claves para elegir un perfume natural · sin correo, se abre al momento</div>
-      </span>
-      <span class="arrow" aria-hidden="true">→</span>
-    </a>
-    <a class="link" href="/go/canela-ceilan/?src=bio-tiktok" rel="noopener sponsored">
-      <span class="icon">🪵</span>
-      <span class="text">
-        <div class="label">Canela de Ceilán en rama</div>
-        <div class="desc">La de verdad: capas finas que se desmoronan. La que buscas en la guía</div>
-      </span>
-      <span class="arrow" aria-hidden="true">→</span>
-    </a>
     <h2 class="section">🌿 Mi perfume natural</h2>
     <a class="link" href="/go/wyld-es/" rel="noopener">
-      <span class="icon">🌿</span>
+      <img class="foto" src="/fotos/wyld-es.jpg" alt="" width="88" height="88">
       <span class="text">
         <div class="label">Perfume natural — Wyld Notes</div>
         <div class="desc">Prueba los 5 aromas en tamaño muestra, haz click aquí</div>
@@ -187,7 +165,7 @@
     </a>
     <h2 class="section">💧 Mis aceites y difusores</h2>
     <a class="link" href="/go/lavanda/" rel="noopener">
-      <span class="icon">💜</span>
+      <img class="foto" src="/fotos/lavanda.jpg" alt="" width="88" height="88">
       <span class="text">
         <div class="label">Aceite de lavanda</div>
         <div class="desc">Para dormir mejor</div>
@@ -203,7 +181,7 @@
       <span class="arrow" aria-hidden="true">→</span>
     </a>
     <a class="link" href="/go/romero-roll-on/" rel="noopener sponsored">
-      <span class="icon">🌿</span>
+      <img class="foto" src="/fotos/romero-roll-on.jpg" alt="" width="88" height="88">
       <span class="text">
         <div class="label">Roll-on de aceite de romero</div>
         <div class="desc">Aromaterapia para enfoque y memoria — orgánico</div>
@@ -211,7 +189,7 @@
       <span class="arrow" aria-hidden="true">→</span>
     </a>
     <a class="link" href="/go/difusor/" rel="noopener sponsored">
-      <span class="icon">💨</span>
+      <img class="foto" src="/fotos/difusor.jpg" alt="" width="88" height="88">
       <span class="text">
         <div class="label">Difusor de aceites esenciales</div>
         <div class="desc">El que uso en mis videos — vidrio soplado</div>
@@ -220,7 +198,7 @@
     </a>
     <h2 class="section">🍵 Lo que uso en la cocina</h2>
     <a class="link" href="/go/olla-lenta/" rel="noopener sponsored">
-      <span class="icon">🍲</span>
+      <img class="foto" src="/fotos/olla-lenta.jpg" alt="" width="88" height="88">
       <span class="text">
         <div class="label">Olla de cocción lenta</div>
         <div class="desc">Para el caldo con hueso: fuego lento durante horas</div>
@@ -228,7 +206,7 @@
       <span class="arrow" aria-hidden="true">→</span>
     </a>
     <a class="link" href="/go/magnesio/" rel="noopener sponsored">
-      <span class="icon">💜</span>
+      <img class="foto" src="/fotos/magnesio.jpg" alt="" width="88" height="88">
       <span class="text">
         <div class="label">Magnesio CALM en polvo</div>
         <div class="desc">El que uso en mi ritual nocturno — se disuelve en agua</div>
@@ -236,7 +214,7 @@
       <span class="arrow" aria-hidden="true">→</span>
     </a>
     <a class="link" href="/go/rallador/" rel="noopener sponsored">
-      <span class="icon">🥕</span>
+      <img class="foto" src="/fotos/rallador.jpg" alt="" width="88" height="88">
       <span class="text">
         <div class="label">Rallador de caja XL</div>
         <div class="desc">El que uso para rallar zanahoria y jengibre en segundos</div>
@@ -244,7 +222,7 @@
       <span class="arrow" aria-hidden="true">→</span>
     </a>
     <a class="link" href="/go/olivo/" rel="noopener sponsored">
-      <span class="icon">🫒</span>
+      <img class="foto" src="/fotos/olivo.jpg" alt="" width="88" height="88">
       <span class="text">
         <div class="label">Té de hojas de olivo</div>
         <div class="desc">Hojas de olivo secas, un solo ingrediente — para tu infusión</div>
@@ -252,10 +230,35 @@
       <span class="arrow" aria-hidden="true">→</span>
     </a>
     <a class="link" href="/go/popotes-vidrio/" rel="noopener sponsored">
-      <span class="icon">🥤</span>
+      <img class="foto" src="/fotos/popotes-vidrio.jpg" alt="" width="88" height="88">
       <span class="text">
         <div class="label">Popotes de vidrio</div>
         <div class="desc">Los que uso para mi agua de la mañana</div>
+      </span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="link" href="/go/canela-ceilan/?src=bio-tiktok" rel="noopener sponsored">
+      <img class="foto" src="/fotos/canela-ceilan.jpg" alt="" width="88" height="88">
+      <span class="text">
+        <div class="label">Canela de Ceilán en rama</div>
+        <div class="desc">La de verdad: capas finas que se desmoronan. La que buscas en la guía</div>
+      </span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+    <h2 class="section">🎁 Guías gratis para ti</h2>
+    <a class="link" href="/go/canela/?src=bio-tiktok" rel="noopener">
+      <img class="foto" src="/fotos/guia-canela.jpg" alt="" width="88" height="88">
+      <span class="text">
+        <div class="label">GRATIS: Canela de Ceilán vs. común (PDF)</div>
+        <div class="desc">Cómo reconocerla en la tienda en 10 segundos · sin correo, se abre al momento</div>
+      </span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="link" href="/go/guia/?src=bio-tiktok" rel="noopener">
+      <img class="foto" src="/fotos/guia-perfume.jpg" alt="" width="88" height="88">
+      <span class="text">
+        <div class="label">GRATIS: Perfume Sin Tóxicos (PDF)</div>
+        <div class="desc">10 claves para elegir un perfume natural · sin correo, se abre al momento</div>
       </span>
       <span class="arrow" aria-hidden="true">→</span>
     </a>
