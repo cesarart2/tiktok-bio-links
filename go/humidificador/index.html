@@ -34,12 +34,20 @@
   .back { display: inline-block; margin-top: 16px; font-size: 13px; color: var(--muted); text-decoration: none; }
   .back:hover { color: var(--accent-deep); }
   .disc { margin-top: 20px; font-size: 11px; color: var(--muted); line-height: 1.45; }
+  .seen { margin: 0 0 18px; }
+  .seen video { display: block; width: 100%; border-radius: 14px; background: #e8eeee; }
+  .seen figcaption { margin-top: 8px; font-size: 13px; color: var(--muted); }
+  .seen figcaption a { color: var(--accent-deep); font-weight: 600; text-decoration: none; }
 </style>
 </head>
 <body>
 <main class="card">
   <h1>Humidificador para el cuarto</h1>
   <p class="lead">Para cuartos con aire seco. Toca abajo para verlo.</p>
+  <figure class="seen">
+    <video src="clip.mp4?v=202701011258" poster="clip.jpg?v=202701011258" autoplay muted loop playsinline preload="metadata"></video>
+    <figcaption>Mira más en el canal: <a href="https://www.youtube.com/@comoentenderatucuerpo" rel="noopener">¿Cómo entender a tu cuerpo? ↗</a></figcaption>
+  </figure>
   <a id="go" class="btn" href="https://www.amazon.com/dp/B0CCY6VG8Z?tag=r2d2ce-20" rel="nofollow sponsored noopener">Míralo →</a>
   <a class="back" href="/comoentender/">← Volver</a>
   <p class="disc">Como Afiliado de Amazon, gano por las compras que califican.</p>
