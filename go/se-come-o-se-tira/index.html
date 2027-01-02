@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>¿Se come o se tira? — GRATIS</title>
+<style>
+  :root { --bg: #f6f3fa; --card: #ffffff; --fg: #241a33; --muted: #6b5f7a; --accent: #7c4dbd; --accent-fg: #ffffff; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif; background: var(--bg);
+         color: var(--fg); -webkit-font-smoothing: antialiased; line-height: 1.5; padding: 24px 16px 40px;
+         display: flex; justify-content: center; min-height: 100vh; }
+  main { width: 100%; max-width: 420px; }
+  .cover { width: 100%; display: block; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 16px; background: var(--card); }
+  .tag { display: block; width: fit-content; margin: 16px auto 6px; font-size: 12px; font-weight: 800; letter-spacing: 2px;
+         background: var(--accent); color: var(--accent-fg); border-radius: 999px; padding: 3px 12px; }
+  h1 { font-size: 22px; line-height: 1.25; text-align: center; }
+  .sub { text-align: center; color: var(--muted); font-size: 14px; margin: 4px 0 18px; }
+  .btn { display: block; text-align: center; background: var(--accent); color: var(--accent-fg); font-weight: 700;
+         font-size: 16px; border-radius: 12px; padding: 14px; text-decoration: none; }
+  .card { background: var(--card); border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
+          border-radius: 16px; padding: 18px; margin-top: 16px; }
+  .card h2 { font-size: 15px; margin-bottom: 12px; }
+  ol { list-style: none; counter-reset: s; }
+  li { counter-increment: s; position: relative; padding-left: 34px; margin-bottom: 12px; font-size: 15px; }
+  li::before { content: counter(s); position: absolute; left: 0; top: 1px; width: 24px; height: 24px; border-radius: 50%;
+               background: var(--accent); color: var(--accent-fg); font-weight: 700; font-size: 13px; text-align: center; line-height: 24px; }
+  .mock { margin: 6px 0 10px; background: #fff; color: #000; border: 1px solid #ddd; border-radius: 10px; padding: 12px; font-size: 13px; }
+  .mock .field { margin-top: 6px; border: 2px solid #000; border-radius: 6px; padding: 6px 10px; color: #888; }
+  .mock .field b { color: #e0115f; }
+  .mock .buy { margin-top: 8px; background: #000; color: #fff; border: 2px solid #000; border-radius: 6px; padding: 7px; text-align: center; font-weight: 700; }
+  .note { font-size: 13px; color: var(--muted); text-align: center; margin-top: 4px; }
+  .bottom { margin-top: 16px; }
+  .back { display: block; text-align: center; margin-top: 14px; font-size: 13px; color: var(--muted); text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+  <span class="tag">GRATIS</span>
+  <img class="cover" src="/go/se-come-o-se-tira/cover.png" alt="¿Se come o se tira?">
+  <h1>¿Se come o se tira?</h1>
+  <p class="sub">Guía gratis · 12 cosas raras en tu comida y qué hacer con cada una</p>
+  <!-- Direct PDF (2026-11-27, Cesar): the old third-party email checkout scared people off (7-noches: 0 downloads there,
+       3 in 28 days once self-hosted). The PDF lives under /go/canela-pdf/ so the go-click-logger counts every open
+       as slug "se-come-o-se-tira-pdf"; the script below forwards ?src= so the channel is kept. -->
+  <a class="btn pdf" href="/go/se-come-o-se-tira-pdf/Se-Come-O-Se-Tira.pdf">Descargar la guía gratis →</a>
+  <p class="note">Se abre al momento. Guárdalo en tu teléfono o compártelo.</p>
+  <p class="note">Sin correo. Sin pagos.</p>
+
+  <a class="back" href="/">← Volver</a>
+</main>
+<script>
+  // Keep the visitor's source (?src=bio-tiktok, …) on the PDF click.
+  var src = new URLSearchParams(location.search).get("src");
+  if (src) document.querySelectorAll("a.pdf").forEach(function (a) {
+    a.href += "?src=" + encodeURIComponent(src);
+  });
+</script>
+</body>
+</html>
